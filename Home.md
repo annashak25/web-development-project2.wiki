@@ -16,7 +16,7 @@ Welcome to the web-development-project2 wiki!
     
     <section>
         <h2>Home Page Content</h2>
-        <!-- Your home page content goes here -->
+        <!Hello, My name is Anna!>
     </section>
 
     <script src="script.js"></script>
